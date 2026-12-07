@@ -17,25 +17,25 @@
     "test:update": "playwright test --update-snapshots"
   },
   "dependencies": {
-    "keycloakify": "^11.16.1",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0"
+    "keycloakify": "^11.16.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@playwright/test": "1.63.0",
+    "@playwright/test": "1.65.2",
     "@storybook/addon-docs": "^10.6.1",
     "@storybook/react-vite": "^10.6.1",
-    "@tailwindcss/vite": "^4.3.3",
-    "@types/node": "^26.6.4",
-    "@types/react": "^19.3.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.1.1",
+    "@vitejs/plugin-react": "^6.3.1",
     "jsx-email": "^3.2.1",
     "keycloakify-emails": "^3.6.0",
     "storybook": "^10.6.1",
     "storybook-dark-mode": "^5.0.0",
     "tailwindcss": "^4.3.3",
     "typescript": "^7.0.2",
-    "vite": "^8.3.2"
+    "vite": "^8.4.1"
   }
 }
