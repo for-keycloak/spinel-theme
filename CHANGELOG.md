@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.1.7](https://github.com/for-keycloak/spinel-theme/compare/v1.1.6...v1.1.7) (2026-12-20)
+
+
+### Bug Fixes
+
+* **deps:** pin patched vite, react-router, postcss and other transitive deps ([f9f6cb6](https://github.com/for-keycloak/spinel-theme/commit/f9f6cb6024521e5af54aeccfef2e417cc82bed9a))
+
+
+### Dependencies
+
+* bump keycloakify, storybook 10, typescript, vite, playwright and node 26 ([0deb47b](https://github.com/for-keycloak/spinel-theme/commit/0deb47b3b510f1a22c64ea05a29a28bef73f6245))
+* bump the minor-versions group across 1 directory with 10 updates ([d30ad68](https://github.com/for-keycloak/spinel-theme/commit/d30ad683b165faa812114275ad5705a008e05c60))
+* bump the minor-versions group across 1 directory with 4 updates ([c4721db](https://github.com/for-keycloak/spinel-theme/commit/c4721db8ba8f3b47292007f6e899839fe5a1dae9))
+
 ## [1.1.6](https://github.com/for-keycloak/spinel-theme/compare/v1.1.5...v1.1.6) (2026-10-03)
 
 
