@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.8](https://github.com/for-keycloak/spinel-theme/compare/v1.1.7...v1.1.8) (2026-12-21)
+
+
+### Dependencies
+
+* bump the minor-versions group with 4 updates ([fc64dec](https://github.com/for-keycloak/spinel-theme/commit/fc64dec0133044523bfcc66f094f79a857fb1bb1))
+
 ## [1.1.7](https://github.com/for-keycloak/spinel-theme/compare/v1.1.6...v1.1.7) (2026-12-20)
 
 
