@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.9](https://github.com/for-keycloak/spinel-theme/compare/v1.1.8...v1.1.9) (2026-12-25)
+
+
+### Dependencies
+
+* bump vite from 8.4.4 to 8.4.5 in the minor-versions group ([770cd09](https://github.com/for-keycloak/spinel-theme/commit/770cd094072f0c19c0ae5497f7380c74acc9d2e3))
+
 ## [1.1.8](https://github.com/for-keycloak/spinel-theme/compare/v1.1.7...v1.1.8) (2026-12-21)
 
 
