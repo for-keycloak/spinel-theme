@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.10](https://github.com/for-keycloak/spinel-theme/compare/v1.1.9...v1.1.10) (2026-12-31)
+
+
+### Dependencies
+
+* bump the minor-versions group across 1 directory with 3 updates ([0553265](https://github.com/for-keycloak/spinel-theme/commit/0553265952d09add494bd7b810643980db2ce9f1))
+
 ## [1.1.9](https://github.com/for-keycloak/spinel-theme/compare/v1.1.8...v1.1.9) (2026-12-25)
 
 
